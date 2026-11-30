@@ -1,3 +1,4 @@
+
 import java.time.LocalDateTime;
 import java.time.Duration;
 
@@ -8,8 +9,6 @@ public class Exit {
     public Exit(ParkingSpotController spotController) {
         this.spotController = spotController;
     }
-
-
 
     public double calculatePrice(ParkingTicket parkingTicket) {
 
@@ -28,10 +27,24 @@ public class Exit {
         // 5. Minimum charge of one hour
         hours = Math.max(1, hours);
 
-        //6. set Exit Time
+        // 6. Store exit time in ticket
         parkingTicket.setExitTime(exitTime);
 
-        // 6. Calculate amount
-        return hours * 10.0;
+        // 7. Calculate amount
+        double amount = hours * 10.0;
+
+        // 8. Find the parking spot
+        ParkingSpot spot = spotController.getSpotById(
+                parkingTicket.getSpot()
+        );
+
+        // 9. Release parking spot
+        boolean released = spotController.removeVehicle(spot);
+
+        if (!released) {
+            throw new IllegalStateException("Unable to release parking spot");
+        }
+
+        return amount;
     }
 }

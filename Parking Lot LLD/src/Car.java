@@ -1,3 +1,4 @@
+
 public class Car implements Vehicle {
 
     private final String vehicleNumber;
