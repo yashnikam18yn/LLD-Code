@@ -40,7 +40,6 @@ public class Main {
         }
 
 
-
         System.out.println("Booking ID: " + booking.getBookId());
         System.out.println("Customer: " + booking.getCustomer().getCustomerName());
         System.out.println("Vehicle: " + booking.getVehicle().getBrand());
