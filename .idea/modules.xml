@@ -3,10 +3,12 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/ConnectionPool/ConnectionPool.iml" filepath="$PROJECT_DIR$/ConnectionPool/ConnectionPool.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Elevator System/Elevator System.iml" filepath="$PROJECT_DIR$/Elevator System/Elevator System.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/LLD-Code.iml" filepath="$PROJECT_DIR$/.idea/LLD-Code.iml" />
       <module fileurl="file://$PROJECT_DIR$/Library Mgmt/Library Mgmt.iml" filepath="$PROJECT_DIR$/Library Mgmt/Library Mgmt.iml" />
       <module fileurl="file://$PROJECT_DIR$/NotificationSystem/NotificationSystem.iml" filepath="$PROJECT_DIR$/NotificationSystem/NotificationSystem.iml" />
       <module fileurl="file://$PROJECT_DIR$/Parking Lot LLD/Parking Lot LLD.iml" filepath="$PROJECT_DIR$/Parking Lot LLD/Parking Lot LLD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Vehicle Rental System/Vehicle Rental System.iml" filepath="$PROJECT_DIR$/Vehicle Rental System/Vehicle Rental System.iml" />
     </modules>
   </component>
 </project>
